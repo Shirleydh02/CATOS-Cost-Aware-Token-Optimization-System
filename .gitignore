@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+alembic_run.log
+scratch/
+debug_*.py
+tmp_api_test.py
+body.json
